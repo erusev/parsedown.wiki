@@ -1,7 +1,7 @@
 Basic usage:
 
 ```php
-$result = Parsedown::instance()->parse($text);
+$markup = Parsedown::instance()->parse($markdown);
 ```
 
 Old-school:
@@ -9,13 +9,13 @@ Old-school:
 ```php
 $Parsedown = new Parsedown();
 
-$result = $Parsedown->parse($text);
+$markup = $Parsedown->parse($markdown);
 ```
 
 Options:
 
 ```php
-$result = Parsedown::instance()
+$markup = Parsedown::instance()
    ->set_breaks_enabled(true) # enables automatic line breaks.
-   ->parse($text);
+   ->parse($markdown);
 ```
