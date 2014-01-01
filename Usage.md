@@ -1,11 +1,7 @@
 Basic usage:
 
 ```php
-$text = 'Hello **Parsedown**!';
-
 $result = Parsedown::instance()->parse($text);
-
-echo $result; # prints: <p>Hello <strong>Parsedown</strong>!</p>
 ```
 
 Old-school:
