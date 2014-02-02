@@ -1,15 +1,15 @@
 Basic usage:
 
 ```php
-$markup = Parsedown::instance()->parse($markdown);
-```
-
-Old-school:
-
-```php
 $Parsedown = new Parsedown();
 
 $markup = $Parsedown->parse($markdown);
+```
+
+Using the ::instance() method.
+
+```php
+$markup = Parsedown::instance()->parse($markdown);
 ```
 
 Options:
