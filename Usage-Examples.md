@@ -1,5 +1,3 @@
-Usage Examples (Preview)
-
 Basic usage:
 
 ~~~ php
