@@ -6,7 +6,7 @@ $Parsedown = new Parsedown();
 $markup = $Parsedown->parse($markdown);
 ```
 
-Using the ::instance() method.
+Using the ::instance() method:
 
 ```php
 $markup = Parsedown::instance()->parse($markdown);
