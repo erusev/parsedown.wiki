@@ -22,6 +22,6 @@ Using options:
 $text = "1st line \n 2nd line";
 
 echo Parsedown::instance()
-   ->set_breaks_enabled(true) # enables automatic line breaks.
+   ->setBreaksEnabled(true) # enables automatic line breaks.
    ->text($text); # would print <p>1st line <br /> 2nd line</p>
 ~~~
