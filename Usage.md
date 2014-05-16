@@ -1,27 +1,27 @@
 Basic usage:
 
 ~~~ php
-$text = 'Hello *Parsedown*!';
-
-echo Parsedown::instance()->text($text); # would print <p>Hello <em>Parsedown</em>!</p>
+echo Parsedown::instance()->text('Hello _Parsedown_!'); # would print <p>Hello <em>Parsedown</em>!</p>
 ~~~
 
-Using the constructor:
+This would also work:
 
 ~~~ php
-$text = 'Hello *Parsedown*!';
-
 $Parsedown = new Parsedown();
 
-echo $Parsedown->text($text); # would print <p>Hello <em>Parsedown</em>!</p>
+echo $Parsedown->text('Hello _Parsedown_!'); # would print <p>Hello <em>Parsedown</em>!</p>
+~~~
+
+Parsing inline elements only (rather than both block-level and inline elements):
+
+~~~ php
+echo Parsedown::instance()->line('Hello _Parsedown_!'); # would print Hello <em>Parsedown</em>!
 ~~~
 
 Using options:
 
 ~~~ php
-$text = "1st line \n 2nd line";
-
 echo Parsedown::instance()
    ->setBreaksEnabled(true) # enables automatic line breaks.
-   ->text($text); # would print <p>1st line <br /> 2nd line</p>
+   ->text("1st line \n 2nd line"); # would print <p>1st line <br /> 2nd line</p>
 ~~~
