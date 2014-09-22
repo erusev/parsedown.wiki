@@ -23,12 +23,15 @@ Using options:
 ~~~ php
 echo Parsedown::instance()
    ->setBreaksEnabled(true) # enables automatic line breaks.
-   ->text("1st line \n 2nd line"); # would print <p>1st line <br /> 2nd line</p>
+   ->text("1st line \n 2nd line"); 
+
+# Output:
+# <p>1st line <br /> 2nd line</p>
 ~~~
 
 ~~~ php
 echo Parsedown::instance()
-   ->setNoMarkup(true) # Disallows (escapes) HTML in Markdown
+   ->setMarkupEscaped(true) # escapes markup (HTML)
    ->text("<div><strong>*Some text*</strong></div>");
 
 # Output:
