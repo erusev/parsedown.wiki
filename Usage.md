@@ -12,7 +12,7 @@ $Parsedown = new Parsedown();
 echo $Parsedown->text('Hello _Parsedown_!'); # would print <p>Hello <em>Parsedown</em>!</p>
 ~~~
 
-Parsing only inline elements (instead of both block-level and inline elements):
+Parsing inline elements only (instead of both block-level and inline elements):
 
 ~~~ php
 echo Parsedown::instance()->line('Hello _Parsedown_!'); # would print Hello <em>Parsedown</em>!
