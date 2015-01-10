@@ -22,7 +22,7 @@ Set options:
 
 ~~~ php
 echo Parsedown::instance()
-   ->setBreaksEnabled(true) # enables automatic line breaks.
+   ->setBreaksEnabled(true) # enables automatic line breaks
    ->text("1st line \n 2nd line"); 
 
 # Output:
@@ -36,4 +36,13 @@ echo Parsedown::instance()
 
 # Output:
 # <p>&lt;div>&lt;strong><em>Some text</em>&lts;/strong>&lt;/div></p>
+~~~
+
+~~~ php
+echo Parsedown::instance()
+   ->setUrlsLinked(false) # prevents automatic linking of URLs
+   ->text("You can find Parsedown at http://parsedown.org");
+
+# Output:
+# <p>You can find Parsedown at http://parsedown.org</p>
 ~~~
