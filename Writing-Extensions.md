@@ -1,4 +1,4 @@
-## Disable Element:
+### Disable Element
 
 ``` php
 class Extension extends Parsedown
@@ -19,7 +19,7 @@ This would disable Header elements. The example overrides 2 methods because ther
 
 Note that if you don't want headers you should also disable support for HTML. You can do that by setting the `MarkupEscaped` option to `true`.
 
-## Change Element Markup
+### Change Element Markup
 
 ``` php
 class Extension extends Parsedown
