@@ -15,7 +15,7 @@ class Extension extends Parsedown
 }
 ```
 
-This would disable Header elements. The class overrides 2 methods because there are 2 kinds of Header elements. You can use the same approach for inline elements (e.g. to disable Image elements override `inlineImage`.
+This would disable Header elements (both Atx Header and Setext Header elements). You can use the same approach for inline elements (e.g. to disable Image elements override `inlineImage`.
 
 Note that if you don't want headers you should also disable support for HTML. You can do that by setting the `MarkupEscaped` option to `true`.
 
