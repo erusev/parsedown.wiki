@@ -1,8 +1,3 @@
-Elements in Markdown can be divided into 2 groups:
-
-- Block (e.g. List, Header, Table, etc.)
-- Inline (e.g. Link, Image, Emphasis, etc.)
-
 ## Disable Element:
 
 ``` php
@@ -42,4 +37,4 @@ class Extension extends Parsedown
 }
 ```
 
-This would prepend a base path to the `src` of Image elements.
+This would prepend a base path to the `src` of Image elements. You can use the same approach to change the markup of any type of element.
