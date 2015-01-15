@@ -38,3 +38,36 @@ class Extension extends Parsedown
 ```
 
 This would prepend a base path to the `src` of Image elements. You can use the same approach to change the markup of any type of element.
+
+### Add Inline Element
+
+``` php
+class Extension extends Parsedown
+{
+    function __construct()
+    {
+        $this->InlineTypes['{'] []= 'ColoredText';
+
+        $this->inlineMarkerList .= '{';
+    }
+
+    protected function inlineColoredText($excerpt)
+    {
+        if (preg_match('/^{c:([#\w]\w+)}([^{]+){\/c}/', $excerpt, $matches))
+        {
+            return array(
+                'extent' => strlen($matches[0]),
+                'element' => array(
+                    'name' => 'span',
+                    'text' => $matches[2],
+                    'attributes' => array(
+                        'style' => 'color: '.$matches[1],
+                    ),
+                ),
+            );
+        }
+    }
+}
+```
+
+This adds a ColoredText inline element. The element is described at https://github.com/erusev/parsedown/issues/262. You can use the same approach to add other inline elements.
