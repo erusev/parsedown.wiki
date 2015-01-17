@@ -1,6 +1,6 @@
 ### Disable Element
 
-This example disables Header elements (both Atx and Setext).
+This example disables Header elements. That is, both Atx Header and Setext Header elements.
 
 ``` php
 class Extension extends Parsedown
