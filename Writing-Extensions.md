@@ -17,7 +17,7 @@ class Extension extends Parsedown
 }
 ```
 
-You can use the same approach for other elements types. This includes inline elements types. For example, to disable Image elements you should override `inlineImage`.
+You can use the same approach for other elements types. This includes inline element types. For example, to disable Image elements you should override `inlineImage`.
 
 Note that to disable all headers you should also disable support for HTML. You can do that by setting the `MarkupEscaped` option to `true`.
 
