@@ -30,9 +30,9 @@ class Extension extends Parsedown
 {
     private $baseImagePath = 'http://cdn.example.com/';
 
-    protected function inlineImage($excerpt)
+    protected function inlineImage($Excerpt)
     {
-        $Image = parent::inlineImage($excerpt);
+        $Image = parent::inlineImage($Excerpt);
 
         $Image['element']['attributes']['src'] = $this->baseImagePath . $Image['element']['attributes']['src'];
 
@@ -57,9 +57,9 @@ class Extension extends Parsedown
         $this->inlineMarkerList .= '{';
     }
 
-    protected function inlineColoredText($excerpt)
+    protected function inlineColoredText($Excerpt)
     {
-        if (preg_match('/^{c:([#\w]\w+)}([^{]+){\/c}/', $excerpt, $matches))
+        if (preg_match('/^{c:([#\w]\w+)}([^{]+){\/c}/', $Excerpt['text'], $matches))
         {
             return array(
                 'extent' => strlen($matches[0]),
