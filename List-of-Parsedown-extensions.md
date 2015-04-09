@@ -21,6 +21,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 - Automatic heading IDs (like GitHub README files) - https://github.com/erusev/parsedown/pull/285
 - Linking @username mentions to user links - https://github.com/erusev/parsedown/issues/281
+- Another version of @username mentions - https://github.com/erusev/parsedown/issues/307
 - Disable parsing of specific HTML elements - https://github.com/erusev/parsedown/issues/229
 
 ## Ideas for extensions
