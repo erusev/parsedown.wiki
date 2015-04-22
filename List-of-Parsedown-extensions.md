@@ -26,6 +26,6 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 ## Ideas for extensions
 
-- GFM checkbox lists - https://github.com/erusev/parsedown/issues/300
+- GitHub-style checkbox lists - https://github.com/erusev/parsedown/issues/300
 - Auto-images - https://github.com/erusev/parsedown/issues/293
 - Markdown Extra Extended - https://github.com/egil/php-markdown-extra-extended
