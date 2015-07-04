@@ -35,7 +35,7 @@ echo Parsedown::instance()
    ->text("<div><strong>*Some text*</strong></div>");
 
 # Output:
-# <p>&lt;div>&lt;strong><em>Some text</em>&lts;/strong>&lt;/div></p>
+# <p>&lt;div&gt;&lt;strong&gt;<em>Some text</em>&lt;/strong&gt;&lt;/div&gt;</p>
 ~~~
 
 ~~~ php
