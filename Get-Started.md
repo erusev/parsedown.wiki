@@ -18,7 +18,7 @@ echo $Parsedown->text('Hello _Parsedown_!');
 # <p>Hello <em>Parsedown</em>!</p>
 ~~~
 
-Parse inline elements (instead of both block-level and inline elements):
+Parse inline elements - instead of both block-level and inline elements:
 
 ~~~ php
 echo Parsedown::instance()->line('Hello _Parsedown_!'); 
