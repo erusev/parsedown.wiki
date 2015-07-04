@@ -1,7 +1,10 @@
 Basic usage:
 
 ~~~ php
-echo Parsedown::instance()->text('Hello _Parsedown_!'); # would print <p>Hello <em>Parsedown</em>!</p>
+echo Parsedown::instance()->text('Hello _Parsedown_!'); 
+
+# Output:
+# <p>Hello <em>Parsedown</em>!</p>
 ~~~
 
 This would also work:
@@ -9,13 +12,19 @@ This would also work:
 ~~~ php
 $Parsedown = new Parsedown();
 
-echo $Parsedown->text('Hello _Parsedown_!'); # would print <p>Hello <em>Parsedown</em>!</p>
+echo $Parsedown->text('Hello _Parsedown_!'); 
+
+# Output:
+# <p>Hello <em>Parsedown</em>!</p>
 ~~~
 
 Parse inline elements (instead of both block-level and inline elements):
 
 ~~~ php
-echo Parsedown::instance()->line('Hello _Parsedown_!'); # would print Hello <em>Parsedown</em>!
+echo Parsedown::instance()->line('Hello _Parsedown_!'); 
+
+# Output:
+# Hello <em>Parsedown</em>!
 ~~~
 
 Set options:
