@@ -77,3 +77,77 @@ class Extension extends Parsedown
 ```
 
 You can use the same approach for other element types.
+
+### Add Multi-Line Element
+
+This example extends the bold element (**) to function on multiple lines.
+
+``` php
+class Extension extends Parsedown
+{
+```
+the array index is the first character of the pattern to match. the second array is all the functions that should be called when the character is found. leave out the block or inline part of the function name.
+``` php
+
+    function __construct()
+    {
+        $this->BlockTypes['*'] []= 'BoldText'; 
+    }
+
+    protected function blockBoldText($Line,$Block)
+    {
+        if (preg_match('/^\*\*/', $Line['text'], $matches))
+        {
+            return array(
+                'char' => $Line['text'][0],
+                'element' => array(
+                    'name' => 'strong',
+                ),
+                'text' => ''
+            );
+        }
+    } 
+```
+Adding the continue to the end of the function will cause this function to be caused on the next line after the start of the block and every proceeding line until 
+``` php
+    protected function blockBoldTextContinue($Line,$Block)
+    {
+        if (isset($Block['complete']))
+        {
+            return;
+        }
+        // A blank newline has occurred
+        if (isset($Block['interrupted']))
+        {
+            $Block['element']['text'] .= "\n";
+            unset($Block['interrupted']);
+        }
+        //Check for end of the block. 
+        if (preg_match('/\*\*/', $Line['text']))
+        {
+            $Block['element']['text'] = substr($Block['element']['text'], 1);
+```
+This will flag the block as complete. The continue function will not be called again. the complete function will be called instead
+
+```php
+            $Block['complete'] = true;
+            return $Block;
+        }
+        
+        $Block['element']['text'] .= "\n".$Line['body'];
+        
+        return $block;
+    }
+}
+```
+
+Adding Complete to the end of the function name will cause this function to be called when the block is marked as complete.
+
+```php
+
+    protected function blockBoldTextComplete($block)
+    {
+        return $block;
+    }
+
+```
