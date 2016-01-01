@@ -59,7 +59,7 @@ class Extension extends Parsedown
 
     protected function inlineColoredText($Excerpt)
     {
-        if (preg_match('/^{c:([#\w]\w+)}([^{]+){\/c}/', $Excerpt['text'], $matches))
+        if (preg_match('/^{c:([#\w]\w+)}(.*?){\/c}/', $Excerpt['text'], $matches))
         {
             return array(
                 'extent' => strlen($matches[0]),
