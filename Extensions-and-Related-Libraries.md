@@ -16,7 +16,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 - [Parsedown Tag Filter](https://github.com/Chris--A/ParsedownFilter) from [@Chris--A](https://github.com/Chris--A)
 - [Parsedown Extra Extensions](https://github.com/perryflynn/parsedown-extra-extensions) from [@perryflynn](https://github.com/perryflynn)
-
+- [Parsedown - Nofollow Links Option](https://github.com/grimmdude/g-parsedown) from [@grimmdude](https://github.com/grimmdude)
 #### Suggested implementations
 
 - Automatic heading IDs (like GitHub README files) - https://github.com/erusev/parsedown/pull/285
