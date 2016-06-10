@@ -8,6 +8,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 - [Laravel-Markdown with Blade-directives](https://github.com/andreasindal/laravel-markdown) from [@andreasindal](https://github.com/andreasindal)
 - [Wordpress plugin for Parsedown](https://github.com/robinadr/parsedown-wp) from [@robinadr](https://github.com/robinadr)
+- [Wordpress plugin for Parsedown Extra](https://wordpress.org/plugins/markdown-shortcode/) (integrates via shortcode, comes with syntax highlighting) from [@johanneshoppe](https://github.com/johanneshoppe)
 - [Laravel wrapper(facade) for Parsedown](https://github.com/maxhoffmann/parsedown-laravel) from [@maxhoffmann](https://github.com/maxhoffmann)
 - [Symfony2 bundle with a Twig filter](https://github.com/dothiv/DothivParsedownBundle) from [@dothiv](https://github.com/dothiv)
 - [Symfony2 bundle for Parsedown and Parsedown Extra with Twig filters](https://github.com/Bgaze/ParsedownBundle) from [@Bgaze](https://github.com/Bgaze)
