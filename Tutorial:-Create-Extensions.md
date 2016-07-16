@@ -136,7 +136,7 @@ This will flag the block as complete. The continue function will not be called a
         
         $Block['element']['text'] .= "\n".$Line['body'];
         
-        return $block;
+        return $Block;
     }
 }
 ```
