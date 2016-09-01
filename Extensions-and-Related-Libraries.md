@@ -6,7 +6,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 #### Wrappers/Providers/Plugins
 
-- [Parsedown service provider for Pimple 3.x or Silex 2.x with an application trait and a Twig filter](https://github.com/clippings/parsedown-provider) from [@clippings](https://github.com/clippings)
+- [Service provider for Pimple 3.x/Silex 2.x with an application trait and a Twig filter](https://github.com/clippings/parsedown-provider) from [@clippings](https://github.com/clippings)
 - [Laravel-Markdown with Blade-directives](https://github.com/andreasindal/laravel-markdown) from [@andreasindal](https://github.com/andreasindal)
 - [Wordpress plugin for Parsedown](https://github.com/robinadr/parsedown-wp) from [@robinadr](https://github.com/robinadr)
 - [Wordpress plugin for Parsedown Extra](https://wordpress.org/plugins/markdown-shortcode/) (integrates via shortcode, comes with syntax highlighting) from [@johanneshoppe](https://github.com/johanneshoppe)
