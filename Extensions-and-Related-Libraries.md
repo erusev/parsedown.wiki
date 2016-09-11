@@ -2,7 +2,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 #### Flavours and dialects
 
-- [Parsedown Extra](https://github.com/erusev/parsedown-extra) - [Markdown Extra](http://en.wikipedia.org/wiki/Markdown_Extra) implementation on top of Parsedown from [@erusev](https://github.com/erusev) (Parsedown author)
+- [Parsedown Extra](https://github.com/erusev/parsedown-extra) - a [Markdown Extra](http://en.wikipedia.org/wiki/Markdown_Extra) implementation on top of Parsedown from [@erusev](https://github.com/erusev) (Parsedown author)
 
 #### Wrappers/Providers/Plugins
 
