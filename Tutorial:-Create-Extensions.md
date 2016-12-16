@@ -1,23 +1,25 @@
 ### Disable Element
 
-This example disables Header elements. That is, both Atx Header and Setext Header elements.
+This example disables *Header elements*. That is, both Atx Header and Setext Header elements.
 
 ``` php
 class Extension extends Parsedown
 {
-    protected function blockHeader($Line)
+
+    protected function blockHeader($line)
     {
         return;
     }
 
-    protected function blockSetextHeader($Line)
+    protected function blockSetextHeader($line)
     {
         return;
     }
+
 }
 ```
 
-You can use the same approach for other elements types. This includes inline element types. For example, to disable Image elements you should override `inlineImage`.
+You can use the same approach for other elements types. This includes inline element types. For example, to disable *Image elements* you should override `inlineImage`.
 
 Note that to disable all headers you should also disable support for HTML. You can do that by setting the `MarkupEscaped` option to `true`.
 
@@ -28,16 +30,18 @@ This example prepends a base path to the `src` of Image elements.
 ``` php
 class Extension extends Parsedown
 {
+
     private $baseImagePath = 'http://cdn.example.com/';
 
-    protected function inlineImage($Excerpt)
+    protected function inlineImage($excerpt)
     {
-        $Image = parent::inlineImage($Excerpt);
+        $image = parent::inlineImage($excerpt);
 
-        $Image['element']['attributes']['src'] = $this->baseImagePath . $Image['element']['attributes']['src'];
+        $image['element']['attributes']['src'] = $this->baseImagePath . $image['element']['attributes']['src'];
 
-        return $Image;
+        return $image;
     }
+
 }
 ```
 
@@ -45,34 +49,40 @@ You can use the same approach for other element types.
 
 ### Add Inline Element
 
-This example adds a ColoredText element. You can find a description of this element at https://github.com/erusev/parsedown/issues/262. 
+This example adds a *ColoredText element*. You can find a description of this element at https://github.com/erusev/parsedown/issues/262. 
 
 ``` php
 class Extension extends Parsedown
 {
+
     function __construct()
     {
-        $this->InlineTypes['{'] []= 'ColoredText';
+        $this->InlineTypes['{'][]= 'ColoredText';
 
         $this->inlineMarkerList .= '{';
     }
 
-    protected function inlineColoredText($Excerpt)
+    protected function inlineColoredText($excerpt)
     {
-        if (preg_match('/^{c:([#\w]\w+)}(.*?){\/c}/', $Excerpt['text'], $matches))
+        if (preg_match('/^{c:([#\w]\w+)}(.*?){\/c}/', $excerpt['text'], $matches))
         {
             return array(
-                'extent' => strlen($matches[0]),
+
+                // How many characters to advance the Parsedown's
+                // cursor after being done processing this tag.
+                'extent' => strlen($matches[0]), 
                 'element' => array(
                     'name' => 'span',
                     'text' => $matches[2],
                     'attributes' => array(
-                        'style' => 'color: '.$matches[1],
+                        'style' => 'color: ' . $matches[1],
                     ),
                 ),
+
             );
         }
     }
+
 }
 ```
 
@@ -80,26 +90,32 @@ You can use the same approach for other element types.
 
 ### Add Multi-Line Element
 
-This example extends the bold element (**) to function on multiple lines.
+This example extends the bold element (**) to work on multiple lines.
 
 ``` php
 class Extension extends Parsedown
 {
-```
-the array index is the first character of the pattern to match. the second array is all the functions that should be called when the character is found. leave out the block or inline part of the function name.
-``` php
 
+    /**
+     * The array index is the first character of the pattern to match.
+     * It is not possible to define patterns longer than one character directly here, as only the first
+     * character of the line will be checked. (eg. Setting $this->BlockTypes['{tag'] won't work.)
+     *
+     * The second array is a list of all functions that should be called when the character is found.
+     *
+     * Leave out the 'block' or 'inline' part of the function name, as it will be prepended automatically.
+     */
     function __construct()
     {
-        $this->BlockTypes['*'] []= 'BoldText'; 
+        $this->BlockTypes['*'][] = 'BoldText'; 
     }
 
-    protected function blockBoldText($Line,$Block)
+    protected function blockBoldText($line, $block)
     {
-        if (preg_match('/^\*\*/', $Line['text'], $matches))
+        if (preg_match('/^\*\*/', $line['text'], $matches))
         {
             return array(
-                'char' => $Line['text'][0],
+                'char' => $line['text'][0],
                 'element' => array(
                     'name' => 'strong',
                 ),
@@ -107,47 +123,50 @@ the array index is the first character of the pattern to match. the second array
             );
         }
     } 
-```
-Adding the continue to the end of the function will cause this function to be caused on the next line after the start of the block and every proceeding line until 
-``` php
-    protected function blockBoldTextContinue($Line,$Block)
+
+    /**
+     * Appending the word `continue` to the function name will cause this function to be
+     * called to process any following lines, until $block['complete'] is set to be 'true'.
+     */
+    protected function blockBoldTextContinue($line, $block)
     {
-        if (isset($Block['complete']))
+        if (isset($block['complete']))
         {
             return;
         }
-        // A blank newline has occurred
-        if (isset($Block['interrupted']))
-        {
-            $Block['element']['text'] .= "\n";
-            unset($Block['interrupted']);
-        }
-        //Check for end of the block. 
-        if (preg_match('/\*\*/', $Line['text']))
-        {
-            $Block['element']['text'] = substr($Block['element']['text'], 1);
-```
-This will flag the block as complete. The continue function will not be called again. the complete function will be called instead
 
-```php
-            $Block['complete'] = true;
-            return $Block;
+        // A blank newline has occurred.
+        if (isset($block['interrupted']))
+        {
+            $block['element']['text'] .= "\n";
+            unset($block['interrupted']);
+        }
+
+        // Check for end of the block. 
+        if (preg_match('/\*\*/', $line['text']))
+        {
+            $block['element']['text'] = substr($block['element']['text'], 1);
+
+            // This will flag the block as 'complete':
+            // 1. The 'continue' function will not be called again.
+            // 2. The 'complete' function will be called instead.
+            $block['complete'] = true;
+            return $block;
         }
         
-        $Block['element']['text'] .= "\n".$Line['body'];
+        $block['element']['text'] .= "\n" . $line['body'];
         
-        return $Block;
+        return $block;
     }
-}
-```
 
-Adding Complete to the end of the function name will cause this function to be called when the block is marked as complete.
-
-```php
-
+    /**
+     * Appending the word `complete` to the function name will cause this function to be
+     * called when the block is marked as *complete* (see the previous method).
+     */
     protected function blockBoldTextComplete($block)
     {
         return $block;
     }
 
+}
 ```
