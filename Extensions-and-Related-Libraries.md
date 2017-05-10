@@ -20,6 +20,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 - [Parsedown Tag Filter](https://github.com/Chris--A/ParsedownFilter) from [@Chris--A](https://github.com/Chris--A)
 - [Parsedown Extra Extensions](https://github.com/perryflynn/parsedown-extra-extensions) from [@perryflynn](https://github.com/perryflynn)
 - [Parsedown Extra with Custom Configurations](https://github.com/tovic/parsedown-extra-plugin) from [@tovic](https://github.com/tovic)
+- [Parsedown Checkbox](https://github.com/leblanc-simon/parsedown-checkbox) from [@leblanc-simon](https://github.com/leblanc-simon/)
 
 #### Suggested implementations
 
@@ -30,6 +31,5 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 
 #### Ideas for extensions
 
-- GitHub-style checkbox lists - https://github.com/erusev/parsedown/issues/300
 - Auto-images - https://github.com/erusev/parsedown/issues/293
 - Markdown Extra Extended - https://github.com/egil/php-markdown-extra-extended
