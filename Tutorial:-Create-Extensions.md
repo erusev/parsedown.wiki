@@ -1,3 +1,11 @@
+## Contents
+* [Disable Element](#Disable-Element)
+* [Change Element Markup](#Change-Element-Markup)
+* [Add Inline Element](#Add-Inline-Element)
+* [Add Multi-Line Element](#Add-Multi-Line-Element)
+
+---
+
 ### Disable Element
 
 This example disables *Header elements*. That is, both Atx Header and Setext Header elements.
