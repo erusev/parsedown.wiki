@@ -1,8 +1,8 @@
 ## Contents
-* [Disable Element](#Disable-Element)
-* [Change Element Markup](#Change-Element-Markup)
-* [Add Inline Element](#Add-Inline-Element)
-* [Add Multi-Line Element](#Add-Multi-Line-Element)
+* [Disable Element](#disable-element)
+* [Change Element Markup](#change-element-markup)
+* [Add Inline Element](#add-inline-element)
+* [Add Multi-Line Element](#add-multi-line-element)
 
 ---
 
