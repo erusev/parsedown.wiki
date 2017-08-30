@@ -1,3 +1,7 @@
+Installation:
+
+Include `Parsedown.php` or install [the composer package](https://packagist.org/packages/erusev/parsedown).
+
 Basic usage:
 
 ~~~ php
