@@ -14,12 +14,12 @@ This example disables *Header elements*. That is, both Atx Header and Setext Hea
 class Extension extends Parsedown
 {
 
-    protected function blockHeader($line)
+    protected function blockHeader($Line)
     {
         return;
     }
 
-    protected function blockSetextHeader($line)
+    protected function blockSetextHeader($Line, array $Block = null)
     {
         return;
     }
