@@ -7,6 +7,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 #### Wrappers/Providers/Plugins
 
 - [Parsedown for Laravel](https://github.com/parsedown/laravel) from [@parsedown](https://github.com/parsedown)
+- [Parsedown Extra for Laravel](https://github.com/bhuvidya/laravel-parsedown-extra) from [@bhuvidya](https://github.com/bhuvidya)
 - [Service provider for Pimple 3.x/Silex 2.x with an application trait and a Twig filter](https://github.com/clippings/parsedown-provider) from [@clippings](https://github.com/clippings)
 - [Laravel-Markdown with Blade-directives](https://github.com/andreasindal/laravel-markdown) from [@andreasindal](https://github.com/andreasindal)
 - [Wordpress plugin for Parsedown](https://github.com/robinadr/parsedown-wp) from [@robinadr](https://github.com/robinadr)
