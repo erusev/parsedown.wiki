@@ -131,8 +131,8 @@ class Extension extends Parsedown
                 'char' => $line['text'][0],
                 'element' => array(
                     'name' => 'strong',
+                    'text' => '',
                 ),
-                'text' => ''
             );
         }
     } 
