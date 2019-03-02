@@ -27,6 +27,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 - [Parsedown Checkbox](https://github.com/leblanc-simon/parsedown-checkbox) from [@leblanc-simon](https://github.com/leblanc-simon/)
 - [Parsedown Tablespan](https://github.com/KENNYSOFT/parsedown-tablespan) from [@KENNYSOFT](https://github.com/KENNYSOFT/)
 - [Parsedown Extreme](https://github.com/BenjaminHoegh/parsedown-extreme) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
+- [Parsedown Toc](https://github.com/BenjaminHoegh/parsedown-toc) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
 
 #### Suggested implementations
 
