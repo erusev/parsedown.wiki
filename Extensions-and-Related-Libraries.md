@@ -28,6 +28,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 - [Parsedown Tablespan](https://github.com/KENNYSOFT/parsedown-tablespan) from [@KENNYSOFT](https://github.com/KENNYSOFT/)
 - [Parsedown Extreme](https://github.com/BenjaminHoegh/parsedown-extreme) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
 - [Parsedown Toc](https://github.com/BenjaminHoegh/parsedown-toc) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
+- [ParsedownMath](https://github.com/BenjaminHoegh/ParsedownMath)
 
 #### Suggested implementations
 
