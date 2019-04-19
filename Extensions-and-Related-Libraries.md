@@ -18,6 +18,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 - [Symfony2 bundle with a Twig filter](https://github.com/dothiv/DothivParsedownBundle) from [@dothiv](https://github.com/dothiv)
 - [Symfony2 bundle for Parsedown and Parsedown Extra with Twig filters](https://github.com/Bgaze/ParsedownBundle) from [@Bgaze](https://github.com/Bgaze)
 - [Magento 2 template engine for Parsedown](https://github.com/SchumacherFM/Magento2-Markdown) from [@SchumacherFM](https://github.com/SchumacherFM)
+- [Datenstrom Yellow extension](https://github.com/datenstrom/yellow-extensions/tree/master/features/markdown) from [@datenstrom](https://github.com/datenstrom)
 
 #### Tweaks and customizations
 
