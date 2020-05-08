@@ -30,6 +30,7 @@ This is a simple list of extensions, plugins and other libraries extending Parse
 - [Parsedown Extended](https://github.com/BenjaminHoegh/parsedownExtended) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
 - [Parsedown Toc](https://github.com/BenjaminHoegh/parsedownToc) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
 - [Parsedown Math](https://github.com/BenjaminHoegh/ParsedownMath) from [@BenjaminHoegh](https://github.com/BenjaminHoegh)
+- [Parsedown/Extra ToC Extension](https://github.com/KEINOS/parsedown-extension_table-of-contents) from [@KEINOS](https://github.com/KEINOS)
 
 #### Suggested implementations
 
