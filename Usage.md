@@ -46,3 +46,16 @@ echo Parsedown::instance()
 # Output:
 # <p>You can find Parsedown at http://parsedown.org</p>
 ~~~
+
+To open a file:
+~~~ php
+include('Parsedown.php);
+$file = file_get_contents('FILE.md');
+$Parsedown = new Parsedown();
+
+echo $Parsedown->text($file);
+
+# Output: *Whatever content your file has inside!*
+# *I used this tutorial to learn this: (https://dcblog.dev/reading-markdown-files-with-parsedown) *
+~~~
+
