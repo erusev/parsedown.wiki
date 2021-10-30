@@ -49,7 +49,7 @@ echo Parsedown::instance()
 
 To open a file:
 ~~~ php
-include('Parsedown.php);
+include('Parsedown.php');
 $file = file_get_contents('FILE.md');
 $Parsedown = new Parsedown();
 
