@@ -3,6 +3,7 @@
 * [Change Element Markup](#change-element-markup)
 * [Add Inline Element](#add-inline-element)
 * [Add Multi-Line Element](#add-multi-line-element)
+* [Line & Block Element Structure](#structure)
 
 ---
 
@@ -183,3 +184,36 @@ class Extension extends Parsedown
 
 }
 ```
+
+
+# Structure
+
+## `$line`
+
+The `$line` structure represents a single line of text from the input Markdown content.
+
+### Key Components:
+
+- **`text`**: This is the actual content of the line being parsed.
+- **`indent`**: Represents the number of spaces at the start of the line. Useful for identifying block elements, like blockquotes or code blocks.
+- **`body`**: It's the content of the line with the leading whitespace (determined by `indent`) removed.
+
+## `$block`
+
+The `$block` structure represents a block-level element in Markdown, such as paragraphs, lists, headers, blockquotes, and more.
+
+### Key Components:
+
+- **`type`**: Identifies the type of the block (e.g., 'Paragraph', 'Header', 'List', etc.).
+- **`indent`**: The base indentation level of the block.
+- **`handler`**: Specifies how the content of the block should be processed. It usually contains:
+    - **`function`**: The method used to process the block's content.
+    - **`argument`**: Arguments passed to the processing function. Typically, it's the content of the block.
+    - **`destination`**: Determines where the output of the processing function should be stored.
+- **`element`**: Contains the final parsed content of the block, ready to be converted to HTML. It typically includes:
+    - **`name`**: The name of the HTML element that represents this block.
+    - **`text`**: The text content of the element.
+    - **`elements`**: An array of sub-elements contained within this block.
+    - **`attributes`**: Any attributes to be added to the HTML element.
+- **`pattern`**: (For lists) A regex pattern to match the list marker.
+- **`data`**: Additional data specific to the block type. For example, for lists, it can contain the marker type (`*`, `-`, or `+` for unordered lists and numbers for ordered lists).
