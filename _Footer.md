@@ -1,8 +1,9 @@
 >[!IMPORTANT] 
 >42
 
->[!NOTE] Testing
+>[!NOTE]
 >43
+> Testing
 
 >[!TIP] 
 >42
